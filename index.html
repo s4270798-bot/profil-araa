@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Character Responsive HTML5 Template</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,600">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/tooplate-style.css">
+</head>
+
+<body class="tm-bg-dark">
+    <main class="tm-container masonry">
+        <div class="item tm-bg-white tm-block tm-block-left" data-desktop-seq-no="1" data-mobile-seq-no="1">
+            <p class="tm-hero-text">&ldquo;Where logic meets aesthetics. This profile belongs to a quiet observer who navigates the complexities of human nature with thoughtful serenity, blending subtle diplomacy with an unyielding sense of justice.&rdquo;</p>
+            <header class="tm-block-brand">
+                <div class="tm-bg-primary-dark tm-text-white tm-block-brand-inner">
+                    <i class="fas fa-braille fa-3x"></i>
+                    <h1 class="tm-brand-name">Character</h1>
+                </div>
+            </header>
+        </div>
+
+        <div class="item" data-desktop-seq-no="2" data-mobile-seq-no="4">
+            <img src="img/image-01.jpeg" alt="Image" class="tm-img-left">
+        </div>
+
+        <div class="item tm-bg-secondary tm-text-white tm-block tm-block-wider tm-block-pad tm-block-left-2" data-desktop-seq-no="3" data-mobile-seq-no="5">
+            <i class="fas fa-award fa-4x tm-block-icon"></i>
+            <p>I believe that every project is a story waiting to be told. I combine logic with aesthetics to create meaningful experiences.</p>
+            <div class="tm-text-right">
+                <a href="#profil-saya" class="tm-btn tm-btn-small tm-btn-primary tm-mt">Read More</a>
+            </div>
+        </div>
+
+        <div class="item" data-desktop-seq-no="4" data-mobile-seq-no="8">
+            <img src="img/image-04.jpeg" alt="Image" class="tm-img-left">
+        </div>
+
+        <div class="tm-footer" id="tmFooter" data-desktop-seq-no="5" data-mobile-seq-no="9">
+            <img src="img/qr-link-tooplate.jpeg" alt="QR Code" class="tm-img-qr">
+            <div>
+                <p class="tm-mb-small">Copyright &copy; 2026 𝘈𝘳𝘢</p>
+                <p>Designed by 𝘈𝘳𝘢 <a rel="nofollow" href="https://www.facebook.com/tooplate">Tooplate</a></p>
+            </div>
+        </div>
+
+        <div class="item" data-desktop-seq-no="6" data-mobile-seq-no="2">
+            <img src="img/image-02.jpeg" alt="Image">
+        </div>
+
+        <div id="profil-saya" class="item tm-block-right" data-desktop-seq-no="7" data-mobile-seq-no="3">
+            <div class="tm-block-right-inner tm-bg-primary-light tm-text-white tm-block tm-block-wider tm-block-pad">
+                <header>
+                    <h2 class="tm-text-uppercase">HEY! I'M SAHARA CAROLINE</h2>
+                </header>
+                <p>It's great to have you here. I'm currently enjoying the process of sharing my ideas and my journey through this space. <a href="https://www.instagram.com/_srcaroline?igsh=NXB4aGdsZjM0czJv" style="color: white; text-decoration: underline;">Follow us</a>. Feel free to look around and get to know me a little better. Thanks for stopping by! :)</p>
+                <p class="tm-mt tm-mb-small">Let's share stories or just chat about anything. Don't hesitate to reach out or simply enjoy whatever I share here.</p>
+            </div>
+        </div>
+
+        <div class="item" data-desktop-seq-no="8" data-mobile-seq-no="6">
+            <img src="img/image-03.jpeg" alt="Image">
+        </div>
+
+        <div class="item tm-bg-white tm-block tm-form-section" data-desktop-seq-no="9" data-mobile-seq-no="7">
+            <div class="tm-form-container tm-block-pad tm-pb-0">
+                <header>
+                    <h2 class="tm-text-uppercase tm-text-gray-light tm-mb">Contact Us</h2>
+                </header>
+                <form action="index.html" class="tm-contact-form" method="POST">
+                    <div class="tm-form-group">
+                        <input type="text" id="contact_name" name="contact_name" class="form-control" placeholder="Name" required/>
+                    </div>
+                    <div class="tm-form-group">
+                        <input type="email" id="contact_email" name="contact_email" class="form-control" placeholder="Email" required/>
+                    </div>
+                    <div class="tm-form-group">
+                        <textarea rows="5" id="contact_message" name="contact_message" class="form-control" placeholder="Message" required></textarea>
+                    </div>
+                    <div class="tm-text-right">
+                        <button type="submit" class="tm-btn tm-btn-secondary tm-btn-pad-big">Send</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script>
+        let callAdjustLayout;
+        let currentLayout = "desktop", nextLayout = "desktop";
+        function adjustLayout() {
+            let block1, block2, block3, block4, block5, block6, block7, block8, block9;
+            if (window.innerWidth <= 1199) {
+                nextLayout = "mobile";
+                block1 = $("div[data-mobile-seq-no='1']"); block2 = $("div[data-mobile-seq-no='2']");
+                block3 = $("div[data-mobile-seq-no='3']"); block4 = $("div[data-mobile-seq-no='4']");
+                block5 = $("div[data-mobile-seq-no='5']"); block6 = $("div[data-mobile-seq-no='6']");
+                block7 = $("div[data-mobile-seq-no='7']"); block8 = $("div[data-mobile-seq-no='8']");
+                block9 = $("div[data-mobile-seq-no='9']");
+            } else {
+                nextLayout = "desktop";
+                block1 = $("div[data-desktop-seq-no='1']"); block2 = $("div[data-desktop-seq-no='2']");
+                block3 = $("div[data-desktop-seq-no='3']"); block4 = $("div[data-desktop-seq-no='4']");
+                block5 = $("div[data-desktop-seq-no='5']"); block6 = $("div[data-desktop-seq-no='6']");
+                block7 = $("div[data-desktop-seq-no='7']"); block8 = $("div[data-desktop-seq-no='8']");
+                block9 = $("div[data-desktop-seq-no='9']");
+            }
+            if (nextLayout !== currentLayout) {
+                block1.after(block2.detach()); block2.after(block3.detach());
+                block3.after(block4.detach()); block4.after(block5.detach());
+                block5.after(block6.detach()); block6.after(block7.detach());
+                block7.after(block8.detach()); block8.after(block9.detach());
+                currentLayout = nextLayout;
+            }
+        }
+        window.onresize = function () {
+            clearTimeout(callAdjustLayout);
+            callAdjustLayout = setTimeout(adjustLayout, 100);
+        }
+        $(function () { adjustLayout(); })
+    </script
+</body>
+</html>
